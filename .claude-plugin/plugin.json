@@ -1,0 +1,24 @@
+{
+  "name": "day-trader-skill",
+  "description": "12 Claude skills for day trading and forex chart analysis: scan thousands of charts, track breaking news, time every entry and exit, review forex across seven timeframes, and replay every outcome before you risk a dollar.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "homepage": "https://github.com/photodicted/trdr_skill_claude",
+  "repository": "https://github.com/photodicted/trdr_skill_claude",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "day-trading",
+    "forex",
+    "forex-analysis",
+    "stock-market",
+    "backtesting",
+    "opening-range-breakout",
+    "paper-trading"
+  ],
+  "skills": "./"
+}
